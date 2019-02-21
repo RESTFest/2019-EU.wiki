@@ -1,0 +1,22 @@
+## Welcome to REST Fest EU (May 31 - June 1, 2019)
+
+#### Location
+
+#### REST Fest 2019 EU Content
+ * [[What Is REST Fest?|WhatIsRESTFest]]
+ * [[Agenda|Agenda]] - start here for Hack Day, Stack Day, 5in5's etc.
+ * [[People|people]]
+ * [[Panel Discussions|Panels]]
+ * [[How to Participate|How-to-Participate]]
+ * [[Code of Conduct|Code-of-Conduct]]
+ * [[About Open Conferences|About]]
+ * [[Travel]]
+
+### Join Us!
+Once you have a ticket, add a page [[here|people]] with some ideas for your talk. We'll look that this a few weeks before the conference and pick out a few as our feature talks. If you want to submit specific talks as a feature talks vs lightning talks, indicate that on your page!
+
+Check out our website <https://2019.restfest.org/eu/>
+
+Join the [Mailing List](https://groups.google.com/forum/#!forum/rest-fest)
+
+**[[How To Participate|How-To-Participate]]**
