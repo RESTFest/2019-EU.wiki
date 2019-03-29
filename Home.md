@@ -2,6 +2,8 @@
 
 #### Location
 
+[Kamienica pod Aniołami - ***Kazimierza Wielkiego 31-33, 50-077 Wrocław***](https://goo.gl/maps/UiA5jck53B62)
+
 #### REST Fest 2019 EU Content
  * [[What Is REST Fest?|WhatIsRESTFest]]
  * [[Agenda|Agenda]] - start here for Hack Day, Stack Day, 5in5's etc.
