@@ -24,7 +24,7 @@ The airport is about 20-30 minutes drive from the center. 24/7 bus transfer and 
 
 ## By Car
 
-For those driving, you can reach Grand Rapids pretty easily. Check the map below as a starter.
+For those driving, you can reach Wrocław pretty easily, following A4 highway from Germany. Check the map below as a starter.
 
 https://goo.gl/maps/imKkixRm4232
 
