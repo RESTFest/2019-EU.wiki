@@ -6,3 +6,10 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 
 1. [[Tomasz Pluskiewicz|tpluscode]]
 1. [[Vlad Stirbu|VladStirbu]]
+1. [[Andrzej Jarzyna|Andrzej Jarzyna]]
+1. [[Samir Amzani|Samir Amzani]]
+1. [[Shelby Switzer|Shelby Switzer]]
+1. [[Paweł Klimczyk|Paweł Klimczyk]]
+1. [[Sebastien Lambla|Sebastien Lambla]]
+1. [[Fran Méndez|Fran Méndez]]
+1. [[Todd Brackley|Todd Brackley]]
