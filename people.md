@@ -12,4 +12,4 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Paweł Klimczyk|Paweł Klimczyk]]
 1. [[Sebastien Lambla|Sebastien Lambla]]
 1. [[Fran Méndez|Fran Méndez]]
-1. [[Todd Brackley|Todd Brackley]]
+1. [[Todd Brackley|Todd-Brackley]]
