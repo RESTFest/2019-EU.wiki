@@ -19,6 +19,6 @@ Once you have a ticket, add a page [[here|people]] with some ideas for your talk
 
 Check out our website <https://2019.restfest.org/eu/>
 
-Join the [Mailing List](https://groups.google.com/forum/#!forum/rest-fest)
+Join us on [Discord!](https://discord.gg/a3ewrAs)
 
 **[[How To Participate|How-To-Participate]]**
