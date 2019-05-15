@@ -33,4 +33,4 @@ TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFes
 - 3:45 - 5:00 : Final Talks and WrapUp
   - TBD
 - 5:00 - 6:00 : TBD
-- 6:30 - 9:00: REST Fest After Party
+- 6:30 - 9:00: REST Fest After Party
