@@ -5,7 +5,7 @@
 HackDay is a chance for all RESTFest participants to join together an collaborate on one or more projects.
 
 - 8:30 - 9:00 : Welcome, Breakfast
-- 9:00 - 12:30 : Hypermedia Workshop with Todd Brackley
+- 9:00 - 12:30 : [Hypermedia Workshop](Hypermedia-Workshop) with [Todd Brackley](Todd-Brackley)
 - 12:30 - 1:30 : **Lunch**
 - 1:30 - 4:00 : Hack day / Breakout Discussions
 - 4:00 - 4:30 : Stand-Ups, Demos
