@@ -6,7 +6,8 @@ That said, good coffee, beer, and proper meatless food may be harder to find. Re
 
 ## Coffee (and tea)
 
-* [Archi-boxx](https://www.facebook.com/archiboxx/) - just outside museum of architecture the best coffee roasters server their delicious coffee
+**TL;DR;** - here's a map of the below locations: https://goo.gl/maps/Fga6qtuLwTNE54718
+
 * [Bema Cafe](https://goo.gl/maps/7CNKbsS45Sr2VR8dA) - a little farther but worth it
 * [Cafe Targowa](https://goo.gl/maps/nckRJSMLwTzCgmDy8) - speciality coffee in an old market hall
 * [Cherubinowy Wędrowiec](https://goo.gl/maps/5duZe2CGMeyrxfDv6) - romantic
@@ -15,9 +16,15 @@ That said, good coffee, beer, and proper meatless food may be harder to find. Re
 * [Paloma](https://goo.gl/maps/64SfcPmKfZ2uWkUW6) - good coffee, also closest to our venue
 
 * [Czajownia](https://goo.gl/maps/P3BXfbQmzCx5KprF9) - authentic asian teas
-* [Herbaciarnia Taergowa](https://goo.gl/maps/pHARmPcoC391akEj8) - tea and coffee with an old school vibe
+* [Herbaciarnia Targowa](https://goo.gl/maps/pHARmPcoC391akEj8) - tea and coffee with an old school vibe
+
+Honorable mention:
+
+* [Archi-boxx](https://www.facebook.com/archiboxx/) - missing from Google Maps, just outside museum of architecture the best coffee roasters server their delicious coffee
 
 ## Veg(an|etarian)
+
+Map should be here: https://goo.gl/maps/45aQ31fS3UVkv8g56, but Google decides that `500 Internal Server Error` is good enough
 
 * [Ahimsa](https://goo.gl/maps/gbzSem3jxerwe5Nz9) - orient-inspired vegan restaurant
 * [Mihiderka](https://goo.gl/maps/mUuv7DxkKPnabQBZA) - every month something new, vegan burgers and other dishes
