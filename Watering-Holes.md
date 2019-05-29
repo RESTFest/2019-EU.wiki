@@ -2,13 +2,28 @@
 
 There are just so many in general [map](https://www.google.com/maps/search/Restauracje/@51.1093367,17.0295703,16.77z/data=!4m2!2m1!6e5)
 
+That said, good coffee, beer, and proper meatless food may be harder to find. Refer to the curated lists below
+
+## Coffee (and tea)
+
+* [Archi-boxx](https://www.facebook.com/archiboxx/) - just outside museum of architecture the best coffee roasters server their delicious coffee
+* [Bema Cafe](https://goo.gl/maps/7CNKbsS45Sr2VR8dA) - a little farther but worth it
+* [Cafe Targowa](https://goo.gl/maps/nckRJSMLwTzCgmDy8) - speciality coffee in an old market hall
+* [Cherubinowy Wędrowiec](https://goo.gl/maps/5duZe2CGMeyrxfDv6) - romantic
+* [Etno Cafe](https://goo.gl/maps/fjtKAC8fSWfL1Cf87) - look out for Etno, a local coffee chain
+* [Giselle](https://goo.gl/maps/ipYNi4uMWV4pkmQaA) - French-style coffee and bakery
+* [Paloma](https://goo.gl/maps/64SfcPmKfZ2uWkUW6) - good coffee, also closest to our venue
+
+* [Czajownia](https://goo.gl/maps/P3BXfbQmzCx5KprF9) - authentic asian teas
+* [Herbaciarnia Taergowa](https://goo.gl/maps/pHARmPcoC391akEj8) - tea and coffee with an old school vibe
+
 ## Veg(an|etarian)
 
-* [Ahimsa](https://goo.gl/maps/gbzSem3jxerwe5Nz9)
-* [Mihiderka](https://goo.gl/maps/mUuv7DxkKPnabQBZA)
-* [najadacze.pl](https://goo.gl/maps/4CBtwKJcbvXgmxn7A)
+* [Ahimsa](https://goo.gl/maps/gbzSem3jxerwe5Nz9) - orient-inspired vegan restaurant
+* [Mihiderka](https://goo.gl/maps/mUuv7DxkKPnabQBZA) - every month something new, vegan burgers and other dishes
+* [najadacze.pl](https://goo.gl/maps/4CBtwKJcbvXgmxn7A) - affordable and tasty, mostly delivery I guess
 * [Vegan Burgers](https://krowarzywa.pl/) - Krowarzywa ([maps](https://www.google.co.nz/maps/place/KROWARZYWA+Vegan+Burger/@51.1107638,17.0297525,15.84z/data=!4m13!1m7!3m6!1s0x470fe9c2d4b58abf:0xb70956aec205e0f5!2zV3JvY8WCYXc!3b1!8m2!3d51.1078852!4d17.0385376!3m4!1s0x0:0xd84bef1aa4394fa6!8m2!3d51.110393!4d17.0276928?authuser=0))
-* [Vega](https://goo.gl/maps/haWZAWBsNt3uWesF6)
+* [Vega](https://goo.gl/maps/haWZAWBsNt3uWesF6) - two storeys of all kinds of vegetable dishes
 
 # Craft Beer Spots
 
