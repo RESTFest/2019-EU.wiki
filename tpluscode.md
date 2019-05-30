@@ -16,4 +16,15 @@ To get in touch:
 
 ### Proposed Talks
 
-tbd
+#### Building Hypermedia app (with running examples)
+ * **Type:** [[Featured talk|Featured-Talk]]
+ * **Level:** All
+ * **Description:** Hypermedia is easier than people think. I will reiterate some common mistakes, solutions to them and show how I employ my own suggestions in practice.
+ * **Background:** Over the years I have been trying to accomplish my vision of a reusable and standards-based approach to building truly hypermedia-driven applications. 
+ * **Links:** tbd
+
+#### Serverless APIs, but not what you expect
+ * **Type:** [[5-in-5|5-in-5]]
+ * **Level:** All
+ * **Description:** There is a little-known platform for running JS code remotely and it can also be used to deploy minimal servers. Probably the simplest solution if you want to deploy something really quickly 
+ * **Links:** later
