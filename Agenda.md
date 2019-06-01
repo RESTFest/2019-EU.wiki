@@ -32,8 +32,8 @@ TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFes
 - 3:00 - 4:00 : [Feature Talks](Featured-Talk) and [5in5 Talks](Five-in-Five) Talks and [Panel Discussions](Panels)
   - 3:00 [[Paweł Klimczyk|Pawel-Klimczyk]] Star API
   - 3:35 [[Łukasz Kobierski|Lukasz-Kobierski]] F# type providers
-  - 3:45 - ...
-- 4:00 - 4:15 - **Break**
-- 4:15 - 5:15 : Final Talks and WrapUp
+  - 3:45 [[Andrzej Jarzyna|Andrzej-Jarzyna]] Contract versioning in a big organisation
+- 4:20 - 4:30 - **Break**
+- 4:30 - 5:15 : Final Talks and WrapUp
   - 4:15 [[Tomasz Pluskiewicz|Tomasz-Pluskiewicz]] - Serverless APIs, but not what you expect via runkit.com
 - 5:30 - 9:00: REST Fest After Party
