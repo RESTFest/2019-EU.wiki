@@ -6,4 +6,4 @@ Besides the world of APIs you can find me somewhere wandering in the wild.
 
 ## Talk
 
-**Subject** Contract versioning in a big organisation
+**Subject** Contract versioning in a big organisation - Panel
