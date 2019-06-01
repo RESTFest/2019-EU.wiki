@@ -32,7 +32,6 @@ TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFes
 - 3:00 - 4:00 : [Feature Talks](Featured-Talk) and [5in5 Talks](Five-in-Five) Talks and [Panel Discussions](Panels)
   - 3:00 [[Paweł Klimczyk|Pawel-Klimczyk]] Star API
   - 3:35 [[Łukasz Kobierski|Lukasz-Kobierski]] F# type providers
-  - 3:30 - ...
   - 3:45 - ...
 - 4:00 - 4:15 - **Break**
 - 4:15 - 5:15 : Final Talks and WrapUp
