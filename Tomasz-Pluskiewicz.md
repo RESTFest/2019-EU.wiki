@@ -28,3 +28,9 @@ To get in touch:
  * **Level:** All
  * **Description:** There is a little-known platform for running JS code remotely and it can also be used to deploy minimal servers. Probably the simplest solution if you want to deploy something really quickly 
  * **Links:** later
+
+#### Statically testing Hydra APIs
+ * **Type:** [[5-in-5|Five-in-Five]]
+ * **Level:** All
+ * **Description:** tbd
+ * **Links:** later
