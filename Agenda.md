@@ -18,11 +18,16 @@ HackDay is a chance for all RESTFest participants to join together an collaborat
 TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFest/2019-EU/wiki/WhatIsRESTFest#everyone-speaks-everyone-listens). All attendees have the opportunity to share their thoughts and ideas in an open, supportive and positive environment of collaboration.
 
 - 8:30 - 10:00 : Welcome, Breakfast 
-- 10:00 - 10:30 : [Feature Talks](Featured-Talk)
-  - TBD
+- 10:00 - 11:00 : [Feature Talks](Featured-Talk)
+  - 10:00 Shelby Switzer
+  - 10:30 Sebastien Lambla
 - 11:00 - 11:15 : **Break**
 - 11:15 - 12:30 : [5in5 Talks](Five-in-Five) and [Panel Discussions](Panels)
-  - TBD
+  - 11:15 Talk 1
+  - 11:30 Talk 2
+  - 11:45 Talk 3
+  - 12:00 Talk 4
+  - 12:15 Talk 5
 - 12:30 - 1:30 : **Lunch**
 - 1:30 - 2:45 : [Feature Talks](Featured-Talk) and [5in5 Talks](Five-in-Five)
   - TBD
