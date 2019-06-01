@@ -22,7 +22,7 @@ TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFes
   - 10:00 Shelby Switzer
   - 10:30 Sebastien Lambla
 - 11:00 - 11:15 : **Break**
-- 11:15 - 12:30 : [5in5 Talks](Five-in-Five) and [Panel Discussions](Panels)
+- 11:15 - 12:30 : [5in5 Talks](Five-in-Five)
   - 11:15 Talk 1
   - 11:30 Talk 2
   - 11:45 Talk 3
