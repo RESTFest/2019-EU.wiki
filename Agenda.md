@@ -28,7 +28,6 @@ TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFes
 - 1:30 - 2:45 : [5in5 Talks](Five-in-Five)
   - 1:30 [[Tomasz Pluskiewicz|Tomasz-Pluskiewicz]] - Building hypermedia app
   - 2:15 [[Vlad Stirbu|Vlad-Stirbu]] - Software architecture in the age of agile
-  - 2:30 ...
 - 2:45 - 3:00 : **Break**
 - 3:00 - 4:00 : [Feature Talks](Featured-Talk) and [5in5 Talks](Five-in-Five) Talks and [Panel Discussions](Panels)
   - TBD
