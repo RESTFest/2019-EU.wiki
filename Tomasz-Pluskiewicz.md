@@ -21,7 +21,10 @@ To get in touch:
  * **Level:** All
  * **Description:** Hypermedia is easier than people think. I will reiterate some common mistakes, solutions to them and show how I employ my own suggestions in practice.
  * **Background:** Over the years I have been trying to accomplish my vision of a reusable and standards-based approach to building truly hypermedia-driven applications. 
- * **Links:** tbd
+ * **Links:** 
+   * [building.hypermedia.app](https://building.hypermedia.app)
+   * [Github](https://github.com/hypermedia-app)
+   * [Hydra](https://hydra-cg.com)
 
 #### Serverless APIs, but not what you expect
  * **Type:** [[5-in-5|Five-in-Five]]
