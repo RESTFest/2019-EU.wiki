@@ -24,10 +24,7 @@ TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFes
 - 11:00 - 11:15 : **Break**
 - 11:45 - 12:30 : [5in5 Talks](Five-in-Five)
   - 11:45 [[Fran Mendez|Fran-Mendez]] - AsyncAPI
-  - 11:30 Talk 2
-  - 11:45 Talk 3
-  - 12:00 Talk 4
-  - 12:15 Talk 5
+  - 12:15 [[Tomasz Pluskiewicz|Tomasz-Pluskiewicz]] - runkit.com
 - 12:30 - 1:30 : **Lunch**
 - 1:30 - 2:45 : [Feature Talks](Featured-Talk) and [5in5 Talks](Five-in-Five)
   - TBD
