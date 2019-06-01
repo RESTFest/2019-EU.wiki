@@ -22,14 +22,14 @@ TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFes
   - 10:00 [[Shelby Switzer|Shelby-Switzer]] - Decentralizing the social web with ActivityPub and JSON
   - 10:30 [[Sebastien Lambla|Sebastien-Lambla]]
 - 11:00 - 11:15 : **Break**
-- 11:45 - 12:30 : [5in5 Talks](Five-in-Five)
+- 11:45 - 12:30 : [Feature Talks](Featured-Talk)
   - 11:45 [[Fran Mendez|Fran-Mendez]] - AsyncAPI
-  - 12:15 [[Tomasz Pluskiewicz|Tomasz-Pluskiewicz]] - Serverless APIs, but not what you expect via runkit.com
 - 12:30 - 1:30 : **Lunch**
-- 1:30 - 2:45 : [Feature Talks](Featured-Talk) and [5in5 Talks](Five-in-Five)
+- 1:30 - 2:45 : [5in5 Talks](Five-in-Five)
+  - 1:30 [[Tomasz Pluskiewicz|Tomasz-Pluskiewicz]] - Serverless APIs, but not what you expect via runkit.com
   - TBD
 - 2:45 - 3:00 : **Break**
-- 3:00 - 4:00 : [5in5 Talks](Five-in-Five) Talks and [Panel Discussions](Panels)
+- 3:00 - 4:00 : [Feature Talks](Featured-Talk) and [5in5 Talks](Five-in-Five) Talks and [Panel Discussions](Panels)
   - TBD
 - 4:00 - 4:15 - **Break**
 - 4:15 - 5:15 : Final Talks and WrapUp
