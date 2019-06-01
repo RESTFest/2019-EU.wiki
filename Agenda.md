@@ -30,7 +30,10 @@ TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFes
   - 2:15 [[Vlad Stirbu|Vlad-Stirbu]] - Software architecture in the age of agile
 - 2:45 - 3:00 : **Break**
 - 3:00 - 4:00 : [Feature Talks](Featured-Talk) and [5in5 Talks](Five-in-Five) Talks and [Panel Discussions](Panels)
-  - TBD
+  - 3:00 [[Paweł Klimczyk|Pawel-Klimczyk]] Star API
+  - 3:15 - ...
+  - 3:30 - ...
+  - 3:45 - ...
 - 4:00 - 4:15 - **Break**
 - 4:15 - 5:15 : Final Talks and WrapUp
   - 4:15 [[Tomasz Pluskiewicz|Tomasz-Pluskiewicz]] - Serverless APIs, but not what you expect via runkit.com
