@@ -36,5 +36,4 @@ TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFes
 - 4:20 - 4:30 - **Break**
 - 4:30 - 5:15 : Final Talks and WrapUp
   - 4:30 [[Tomasz Pluskiewicz|Tomasz-Pluskiewicz]] - Serverless APIs, but not what you expect via runkit.com
-  - More?
 - 5:30 - 9:00: REST Fest After Party
