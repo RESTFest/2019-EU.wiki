@@ -13,3 +13,5 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Sebastien Lambla|Sebastien-Lambla]]
 1. [[Fran Méndez|Fran-Mendez]]
 1. [[Todd Brackley|Todd-Brackley]]
+1. [[Łukasz Kobierski|Lukasz-Kobierski]]
+1. [[Tomasz Trzciński|Tomasz-Trzcinski]]
