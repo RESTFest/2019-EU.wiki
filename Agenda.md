@@ -17,20 +17,19 @@ HackDay is a chance for all RESTFest participants to join together an collaborat
 
 TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFest/2019-EU/wiki/WhatIsRESTFest#everyone-speaks-everyone-listens). All attendees have the opportunity to share their thoughts and ideas in an open, supportive and positive environment of collaboration.
 
-- 8:30 - 9:30 : Welcome, Breakfast 
-- 9:30 - 10:30 : [Feature Talks](Featured-Talk)
+- 8:30 - 10:00 : Welcome, Breakfast 
+- 10:00 - 10:30 : [Feature Talks](Featured-Talk)
   - TBD
-- 10:30 - 10:45 : **Break**
-- 10:45 - 12:00 : [5in5 Talks](Five-in-Five) and [Panel Discussions](Panels)
+- 11:00 - 11:15 : **Break**
+- 11:15 - 12:30 : [5in5 Talks](Five-in-Five) and [Panel Discussions](Panels)
   - TBD
-- 12:00 - 1:00 : **Lunch**
-- 1:00 - 2:15 : [Feature Talks](Featured-Talk) and [5in5 Talks](Five-in-Five)
+- 12:30 - 1:30 : **Lunch**
+- 1:30 - 2:45 : [Feature Talks](Featured-Talk) and [5in5 Talks](Five-in-Five)
   - TBD
-- 2:15 - 2:30 : **Break**
-- 2:30 - 3:30 : [5in5 Talks](Five-in-Five) Talks and [Panel Discussions](Panels)
+- 2:45 - 3:00 : **Break**
+- 3:00 - 4:00 : [5in5 Talks](Five-in-Five) Talks and [Panel Discussions](Panels)
   - TBD
-- 3:30 - 3:45 - **Break**
-- 3:45 - 5:00 : Final Talks and WrapUp
+- 4:00 - 4:15 - **Break**
+- 4:15 - 5:15 : Final Talks and WrapUp
   - TBD
-- 5:00 - 6:00 : TBD
-- 6:30 - 9:00: REST Fest After Party
+- 5:30 - 9:00: REST Fest After Party
