@@ -1,4 +1,6 @@
-Long time REST practitioner in industrial and research organisations. Nowadays exploring how to bridge the gap between developers and compliance officers in agile teams at [CompliancePal](https://compliancepal.eu).
+Long time REST practitioner in industrial and research organisations, developing solutions for smart spaces, virtual augmented reality, and medical.
+
+Nowadays exploring how to bridge the gap between developers and compliance officers in agile teams at [CompliancePal](https://compliancepal.eu).
 
 ## Proposed Talk
 
