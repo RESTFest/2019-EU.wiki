@@ -20,10 +20,10 @@ TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFes
 - 8:30 - 10:00 : Welcome, Breakfast 
 - 10:00 - 11:00 : [Feature Talks](Featured-Talk)
   - 10:00 [[Shelby Switzer|Shelby-Switzer]] - Decentralizing the social web with ActivityPub and JSON
-  - 10:30 Sebastien Lambla
+  - 10:30 [[Sebastien Lambla|Sebastien-Lambla]]
 - 11:00 - 11:15 : **Break**
-- 11:15 - 12:30 : [5in5 Talks](Five-in-Five)
-  - 11:15 Talk 1
+- 11:45 - 12:30 : [5in5 Talks](Five-in-Five)
+  - 11:45 [[Fran Mendez|Fran-Mendez]] - AsyncAPI
   - 11:30 Talk 2
   - 11:45 Talk 3
   - 12:00 Talk 4
